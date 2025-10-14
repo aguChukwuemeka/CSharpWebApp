@@ -1,0 +1,29 @@
+@CSharpWebApp_HostAddress = https://localhost:7236
+
+GET {{CSharpWebApp_HostAddress}}/api/region
+Accept: application/json
+
+###
+GET {{CSharpWebApp_HostAddress}}/api/region/434
+Accept: application/json
+
+###
+POST {{CSharpWebApp_HostAddress}}/api/region/
+Content-Type: application/json
+
+{
+  "name": "Agu Chukwuemeka",
+  "code": "QCode",
+  "regionImageUrl": "imageUrl.png"
+}
+
+###
+PUT {{CSharpWebApp_HostAddress}}/api/user/234
+Content-Type: application/json
+
+{
+  name: ""
+}
+
+###
+DELETE {{CSharpWebApp_HostAddress}}/api/user/432
